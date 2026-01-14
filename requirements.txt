@@ -1,0 +1,27 @@
+# Core Dagster
+dagster>=1.6.0,<2.0.0
+dagster-webserver>=1.6.0,<2.0.0
+
+# Data Processing
+pandas>=2.0.0,<3.0.0
+
+# API Integration
+requests>=2.31.0,<3.0.0
+tastytrade>=8.0.0,<9.0.0
+
+# Database
+pymysql>=1.1.0,<2.0.0
+sqlalchemy>=2.0.0,<3.0.0
+
+# Configuration
+python-dotenv>=1.0.0,<2.0.0
+
+# Testing (optional - uncomment to use)
+# pytest>=7.4.0,<8.0.0
+# pytest-cov>=4.1.0,<5.0.0
+# pytest-mock>=3.12.0,<4.0.0
+
+# Code Quality (optional - uncomment to use)
+# black>=23.0.0,<24.0.0
+# ruff>=0.1.0,<1.0.0
+# mypy>=1.7.0,<2.0.0
